@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "454006889527",
+    "project_id": "m32-bot-c1234",
+    "storage_bucket": "m32-bot-c1234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454006889527:android:ffda43c623af8c4be1f3b2",
+        "android_client_info": {
+          "package_name": "com.botmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCster1f5RPnJcKeO6mAT3XnJNGp8feEqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
